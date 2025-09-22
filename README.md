@@ -1,2 +1,2 @@
 # test-repository-project
-test repository
+This is a test commit.
